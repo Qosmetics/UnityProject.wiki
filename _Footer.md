@@ -1,0 +1,1 @@
+Get New updates before anyone and read about plans before anywhere else by [Joining the patreon!](https://www.patreon.com/Qosmetics)
