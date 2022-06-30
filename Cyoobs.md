@@ -1,6 +1,6 @@
 # Exporting Cyoobs
 
-Now that you have opened the Cyoobs scene, you should be seeing a screen similiar to this:
+Now that you have opened the Cyoobs scene, you should be seeing a screen similar to this:
 
 ![Cyoob Screen View][CyoobScreen]
 
@@ -10,7 +10,7 @@ Now we'll break down the various tools qosmetics has here that can prove useful 
 
 ### Template
 
-From left to right, we'll first see the Cyoobs scene hierarchym there's not a lot of note here, except the Template Cyoobs there, which are just there to show a basic setup for making Cyoobs.
+From left to right, we'll first see the Cyoobs scene hierarchy there's not a lot of note here, except the Template Cyoobs there, which are just there to show a basic setup for making Cyoobs.
 
 ### Scene view
 
@@ -20,7 +20,7 @@ Then we see the scene view, this view is pretty much just the same as any other,
 
 Next is the inspector for the Cyoob. Here there's the options to configure the cyoob for export, letting you edit the metadata for it. Here you can fill out the objectname, the author, description, and even configure a thumbnail. If there is no thumbnail you can make one using the `Generate thumbnail` button.
 
-You can also configure whether or not the game should or should not keep the original arrows for the models it replaces, because you may not have custom arrows or something similiar on your cyoobs, so this should be configurable.
+You can also configure whether or not the game should or should not keep the original arrows for the models it replaces, because you may not have custom arrows or something similar on your cyoobs, so this should be configurable.
 
 Next there is the export button, using this button you can easily export the cyoob you've currently selected, to a location of your choosing. If you have [Pushing to Quest] enabled in the [Project Settings], you can even click that here to export the file, and then push it to your quest.
 
@@ -36,10 +36,10 @@ This category has shrunk compared to the whacker visualizers, because there's ju
 
 ### Create Cyoob
 
-Using this tool lets you create a basic cyoob using a template model for the sabers, making it easy for you to just setup a cyoob properly. You'll probably still have to apply the materials properly to the cyoob.
+Using this tool lets you create a basic cyoob using a template model for the notes, making it easy for you to just setup a cyoob properly. You'll probably still have to apply the materials properly to the cyoob.
 
 #### General
- - **Name**:
+ - **Name**: The name used in the objectName part of the model config
 ##### Required
  - **Arrow Prefab**: The prefab for the arrow
  - **Note Prefab**: The prefab for the note
@@ -57,6 +57,8 @@ Using this tool lets you create a basic cyoob using a template model for the sab
 This is pretty much the same as for the whackers, with this you can test out what things will look like in game, currently just containing custom colors.
 
 ### Other tools
+
+These tools did not fit in any category, but are still useful.
 
  - **Select All Renderers**: Selects all the renderers on the cyoob you are editing, can be useful if you need to do something with all of them
  - **Detect Mirrorable**: Detect if the model you are making can properly be mirrored, just checks out if the properties needed for mirroring are on ALL materials on your object.

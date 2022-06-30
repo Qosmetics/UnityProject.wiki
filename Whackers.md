@@ -1,6 +1,6 @@
 # Exporting Whackers
 
-Now that you have opened the Whackers scene, you should be seeing a screen similiar to this:
+Now that you have opened the Whackers scene, you should be seeing a screen similar to this:
 
 ![Whacker Screen View][WhackerScreen]
 
