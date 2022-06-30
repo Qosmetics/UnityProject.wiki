@@ -43,6 +43,9 @@ And now we'll break down the settings seen here so that you know what each of th
      **{Extension}**: The extension of the file type, differs per file type (.whacker/.cyoob/.box)
  
  - **Show Overlay**: whether or not to show the overlay in the main scene view.
+
+##### Pushing to Quest
+
  - **Allow Pushing to quest**: whether or not to allow the project to push your files to the quest automatically. If you enable this a new button appears next to the export button that lets you automatically push the file to your quest, to make it easier to test things. 
  - **Wireless**: This only shows up if you allow pushing to quest. Allow the pushing to your quest to be done wirelessly, this does mean you need to setup wireless ADB yourself.
  - **Quest IP Address**: This only shows up when you toggle Wireless on, and requires you to input the quest IP address for the wireless connection.
