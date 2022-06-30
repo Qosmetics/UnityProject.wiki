@@ -58,7 +58,7 @@ There are 3 types of visualizers here, with the following effects:
 
 ### Create Whacker
 
-Using this tool lets you create a basic whacker using a template model for the sabers, making it easy for you to just setup a whacker properly. You'll probably still have to apply the materials properly to the whacker.
+Using this tool lets you create a basic whacker using a template model for the whackers, making it easy for you to just setup a whacker properly. You'll probably still have to apply the materials properly to the whacker.
 
 #### General
  - **Name**: the objectName used for the whacker
