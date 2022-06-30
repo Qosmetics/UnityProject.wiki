@@ -28,6 +28,20 @@ There is also the Trail script, this was not visible in the first screenshot so 
 
 ![Trail script View][TrailScreen]
 
+For trails not a lot changed compared to the old project. Trails pretty much still just consist of the same things.
+
+ - **Top**: The transform signifying the top of your trail
+ - **Bottom**: The transform signifying the bottom of your trail
+ - **ColorType**: The colortype to use, use either of the following:
+   - Left Color
+   - Right Color
+   - Custom Color
+ - **Material**: The material to use for the trail
+ - **Trail Color**: The Trail color, only visible if Custom Color is selected for the ColorType
+ - **Multiplier Color**: The color the main color gets multiplied by, always applied.
+ - **Trail Length**: The length of the trail, 14 is a good default usually
+ - **Whitestep**: how much of the trail is going to have the whitestep, whitestep is a gradient from white to the color, and the value * 100 is the percent that it fully is transitioned at.
+
 ## Whacker Tools
 
 Lastly, there are the whacker tools, these provide you with some sanity checks for the objects you are making, or let you easily make templates, and all around are just useful for making whackers. Each of these subcategories can be expanded/folded using the little triangle. We'll break these down as well:
